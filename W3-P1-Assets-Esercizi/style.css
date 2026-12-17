@@ -1,0 +1,87 @@
+:root {
+    --purple: #754ffe;
+    --teal: #19cb98;
+    --bg-light: #f5f4f8;
+}
+
+body {
+    background-color: var(--bg-light);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.hero-section {
+    background-color: var(--purple);
+}
+
+.btn-teal {
+    background-color: var(--teal);
+    border-color: var(--teal);
+    color: #fff;
+}
+
+.btn-teal:hover {
+    background-color: #14b386;
+    border-color: #14b386;
+    color: #fff;
+}
+
+.hero-img {
+    max-height: 320px;
+}
+
+.feature-icon {
+    width: 42px;
+    height: 42px;
+    background-color: #ffeeda;
+    color: #e68a2e;
+}
+
+.course-thumb {
+    height: 145px;
+    object-fit: cover;
+}
+
+.avatar-sm {
+    width: 36px;
+    height: 36px;
+    object-fit: cover;
+}
+
+.avatar-md {
+    width: 44px;
+    height: 44px;
+    object-fit: cover;
+}
+
+.author-avatar {
+    width: 22px;
+    height: 22px;
+    object-fit: cover;
+}
+
+.profile-dropdown {
+    width: 250px;
+}
+
+.level-bars {
+    color: var(--purple);
+}
+
+.carousel-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    border: 1px solid #ddd;
+    background-color: #fff;
+}
+
+.prev-arrow {
+    left: -14px;
+}
+
+.next-arrow {
+    right: -14px;
+}

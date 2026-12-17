@@ -1,0 +1,721 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>W3-P1</title>
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+            rel="stylesheet"
+    >
+    <link
+            href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+            rel="stylesheet"
+    >
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="bg-white border-bottom sticky-top">
+    <nav class="navbar navbar-expand-lg py-2">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center me-3" href="#">
+                <img src="assets/logo.svg" alt="Geeks logo" height="30">
+            </a>
+
+            <div class="d-flex align-items-center gap-2 order-lg-3 ms-auto ms-lg-0">
+                <div class="dropdown">
+                    <button
+                            class="btn btn-light rounded-circle icon-circle position-relative"
+                            type="button"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false"
+                            aria-label="Notifications"
+                    >
+                        <i class="bi bi-bell"></i>
+                        <span class="notif-dot"></span>
+                    </button>
+                    <ul class="dropdown-menu dropdown-menu-end shadow-sm border-0 mt-2 p-2 notif-menu">
+                        <li class="px-2 py-1 fw-semibold small text-muted">Notifications</li>
+                        <li><hr class="dropdown-divider my-1"></li>
+                        <li>
+                            <a class="dropdown-item rounded small py-2" href="#">
+                                New courses added in JavaScript &amp; React
+                            </a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="dropdown">
+                    <button
+                            class="btn p-0 border-0 bg-transparent position-relative avatar-trigger"
+                            type="button"
+                            data-bs-toggle="dropdown"
+                            aria-expanded="false"
+                            aria-label="Account menu"
+                    >
+                        <img
+                                src="assets/avatar-1.jpg"
+                                alt="Annette Black"
+                                class="rounded-circle avatar-sm"
+                        >
+                        <span class="online-dot"></span>
+                    </button>
+
+                    <div class="dropdown-menu dropdown-menu-end shadow border-0 mt-2 p-0 profile-dropdown">
+                        <div class="d-flex align-items-center gap-3 p-3 border-bottom">
+                            <div class="position-relative flex-shrink-0">
+                                <img
+                                        src="assets/avatar-1.jpg"
+                                        alt="Annette Black"
+                                        class="rounded-circle avatar-md"
+                                >
+                                <span class="online-dot online-dot-md"></span>
+                            </div>
+                            <div class="min-w-0">
+                                <div class="fw-bold text-dark lh-sm">Annette Black</div>
+                                <div class="small text-muted text-truncate">annette@geeksui.com</div>
+                            </div>
+                        </div>
+
+                        <ul class="list-unstyled m-0 py-2">
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center gap-2 py-2 px-3" href="#">
+                                    <i class="bi bi-person"></i>
+                                    <span>Profile</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center gap-2 py-2 px-3" href="#">
+                                    <i class="bi bi-star"></i>
+                                    <span>Subscription</span>
+                                </a>
+                            </li>
+                            <li>
+                                <a class="dropdown-item d-flex align-items-center gap-2 py-2 px-3" href="#">
+                                    <i class="bi bi-gear"></i>
+                                    <span>Settings</span>
+                                </a>
+                            </li>
+                        </ul>
+
+                        <div class="border-top py-1">
+                            <a class="dropdown-item d-flex align-items-center gap-2 py-2 px-3" href="#">
+                                <i class="bi bi-power"></i>
+                                <span>Sign Out</span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <button
+                        class="navbar-toggler border-0 px-2"
+                        type="button"
+                        data-bs-toggle="collapse"
+                        data-bs-target="#mainNavbar"
+                        aria-controls="mainNavbar"
+                        aria-expanded="false"
+                        aria-label="Toggle navigation"
+                >
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+            </div>
+
+            <div class="collapse navbar-collapse order-lg-2" id="mainNavbar">
+                <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-lg-2">
+                    <li class="nav-item dropdown">
+                        <a
+                                class="nav-link dropdown-toggle fw-medium text-dark"
+                                href="#"
+                                role="button"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                        >
+                            Browse
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-sm">
+                            <li><a class="dropdown-item" href="#recommended">Web Development</a></li>
+                            <li><a class="dropdown-item" href="#popular">Frontend</a></li>
+                            <li><a class="dropdown-item" href="#trending">Backend</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a
+                                class="nav-link dropdown-toggle fw-medium text-dark"
+                                href="#"
+                                role="button"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                        >
+                            Landings
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-sm">
+                            <li><a class="dropdown-item" href="#">Courses</a></li>
+                            <li><a class="dropdown-item" href="#">Lead Course</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a
+                                class="nav-link dropdown-toggle fw-medium text-dark"
+                                href="#"
+                                role="button"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                        >
+                            Pages
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-sm">
+                            <li><a class="dropdown-item" href="#">About</a></li>
+                            <li><a class="dropdown-item" href="#">Pricing</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a
+                                class="nav-link dropdown-toggle fw-medium text-dark"
+                                href="#"
+                                role="button"
+                                data-bs-toggle="dropdown"
+                                aria-expanded="false"
+                        >
+                            Accounts
+                        </a>
+                        <ul class="dropdown-menu border-0 shadow-sm">
+                            <li><a class="dropdown-item" href="#">Instructor</a></li>
+                            <li><a class="dropdown-item" href="#">Student</a></li>
+                        </ul>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<section class="hero-section text-white pt-5 pb-0">
+    <div class="container">
+        <div class="row align-items-center gy-4">
+            <div class="col-lg-6 pb-lg-5">
+                <h1 class="display-5 fw-bold mb-3">Welcome Web Students!</h1>
+                <p class="hero-subtitle mb-4">
+                    Hand-picked Instructor and expertly crafted courses, designed for the modern students and entrepreneur.
+                </p>
+                <div class="d-flex flex-wrap gap-2">
+                    <a href="#recommended" class="btn btn-teal fw-semibold px-4 py-2">
+                        Browse Courses
+                    </a>
+                    <a href="#popular" class="btn btn-light text-dark fw-semibold px-4 py-2">
+                        Are You Instructor?
+                    </a>
+                </div>
+            </div>
+            <div class="col-lg-6 text-center align-self-end">
+                <img
+                        src="assets/hero-img.png"
+                        alt="Smiling web student"
+                        class="img-fluid hero-img d-block mx-auto"
+                >
+            </div>
+        </div>
+    </div>
+</section>
+
+<section class="bg-white border-bottom py-4">
+    <div class="container">
+        <div class="row gy-3">
+            <div class="col-12 col-md-4">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="feature-icon rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
+                        <i class="bi bi-camera-video"></i>
+                    </div>
+                    <div>
+                        <div class="fw-semibold text-dark">30,000 online courses</div>
+                        <div class="small text-muted">Enjoy a variety of fresh topics</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="feature-icon rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
+                        <i class="bi bi-people"></i>
+                    </div>
+                    <div>
+                        <div class="fw-semibold text-dark">Expert instruction</div>
+                        <div class="small text-muted">Find the right instructor for you</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-12 col-md-4">
+                <div class="d-flex align-items-center gap-3">
+                    <div class="feature-icon rounded-circle d-flex align-items-center justify-content-center flex-shrink-0">
+                        <i class="bi bi-clock"></i>
+                    </div>
+                    <div>
+                        <div class="fw-semibold text-dark">Lifetime access</div>
+                        <div class="small text-muted">Learn on your schedule</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<main class="py-5">
+    <div class="container">
+        <section id="recommended" class="mb-5">
+            <h2 class="h4 fw-bold text-dark mb-3">Recommended to you</h2>
+            <div class="carousel-wrapper position-relative">
+                <button class="carousel-arrow prev-arrow" type="button" aria-label="Previous courses">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+
+                <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+                    <div class="col">
+                        <article class="card course-card h-100 border-0 shadow-sm">
+                            <img src="assets/course-graphql.jpg" class="card-img-top course-thumb" alt="GraphQL course">
+                            <div class="card-body p-2 p-sm-3 d-flex flex-column">
+                                <h3 class="h6 fw-bold course-title mb-2">
+                                    <a href="#" class="text-decoration-none text-dark">GraphQL: introduction to graphQL for beginners</a>
+                                </h3>
+                                <div class="course-meta text-muted mb-2 d-flex align-items-center flex-nowrap gap-2">
+                                    <span class="text-nowrap"><i class="bi bi-clock me-1"></i>2h 40m</span>
+                                    <span class="level-bars level-advance text-nowrap"><i class="bi bi-bar-chart-fill"></i> Advance</span>
+                                </div>
+                                <div class="course-rating mb-2 d-flex align-items-center flex-nowrap gap-1">
+                    <span class="text-warning text-nowrap">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i>
+                    </span>
+                                    <span class="fw-semibold text-warning">2.5</span>
+                                    <span class="text-muted text-truncate">(1,500)</span>
+                                </div>
+                                <div class="mt-auto pt-1">
+                                    <span class="fw-bold text-dark">$500</span>
+                                    <span class="text-muted text-decoration-line-through small ms-1">$600</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 pt-0 px-2 px-sm-3 pb-3 d-flex align-items-center justify-content-between gap-1">
+                                <div class="d-flex align-items-center gap-2 min-w-0">
+                                    <img src="assets/avatar-2.jpg" alt="Brooklyn Simmons" class="rounded-circle author-avatar">
+                                    <span class="small text-muted text-truncate">Brooklyn Simmons</span>
+                                </div>
+                                <i class="bi bi-bookmark text-muted flex-shrink-0"></i>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card course-card h-100 border-0 shadow-sm">
+                            <img src="assets/course-javascript.jpg" class="card-img-top course-thumb" alt="JavaScript course">
+                            <div class="card-body p-2 p-sm-3 d-flex flex-column">
+                                <h3 class="h6 fw-bold course-title mb-2">
+                                    <a href="#" class="text-decoration-none text-dark">A Complete Beginner's Guide to JavaScript</a>
+                                </h3>
+                                <div class="course-meta text-muted mb-2 d-flex align-items-center flex-nowrap gap-2">
+                                    <span class="text-nowrap"><i class="bi bi-clock me-1"></i>4h 10m</span>
+                                    <span class="level-bars level-advance text-nowrap"><i class="bi bi-bar-chart-fill"></i> Advance</span>
+                                </div>
+                                <div class="course-rating mb-2 d-flex align-items-center flex-nowrap gap-1">
+                    <span class="text-warning text-nowrap">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i>
+                    </span>
+                                    <span class="fw-semibold text-warning">3.5</span>
+                                    <span class="text-muted text-truncate">(7,500)</span>
+                                </div>
+                                <div class="mt-auto pt-1">
+                                    <span class="fw-bold text-dark">$700</span>
+                                    <span class="text-muted text-decoration-line-through small ms-1">$850</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 pt-0 px-2 px-sm-3 pb-3 d-flex align-items-center justify-content-between gap-1">
+                                <div class="d-flex align-items-center gap-2 min-w-0">
+                                    <img src="assets/avatar-3.jpg" alt="Jenny Wilson" class="rounded-circle author-avatar">
+                                    <span class="small text-muted text-truncate">Jenny Wilson</span>
+                                </div>
+                                <i class="bi bi-bookmark text-muted flex-shrink-0"></i>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col d-none d-lg-block">
+                        <article class="card course-card h-100 border-0 shadow-sm">
+                            <img src="assets/course-node.jpg" class="card-img-top course-thumb" alt="Node.js course">
+                            <div class="card-body p-2 p-sm-3 d-flex flex-column">
+                                <h3 class="h6 fw-bold course-title mb-2">
+                                    <a href="#" class="text-decoration-none text-dark">Beginning Node.js, Express &amp; MongoDB Development</a>
+                                </h3>
+                                <div class="course-meta text-muted mb-2 d-flex align-items-center flex-nowrap gap-2">
+                                    <span class="text-nowrap"><i class="bi bi-clock me-1"></i>2h 00m</span>
+                                    <span class="level-bars level-intermediate text-nowrap"><i class="bi bi-bar-chart-fill"></i> Intermediate</span>
+                                </div>
+                                <div class="course-rating mb-2 d-flex align-items-center flex-nowrap gap-1">
+                    <span class="text-warning text-nowrap">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </span>
+                                    <span class="fw-semibold text-warning">4.5</span>
+                                    <span class="text-muted text-truncate">(15,700)</span>
+                                </div>
+                                <div class="mt-auto pt-1">
+                                    <span class="fw-bold text-dark">$800</span>
+                                    <span class="text-muted text-decoration-line-through small ms-1">$1050</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 pt-0 px-2 px-sm-3 pb-3 d-flex align-items-center justify-content-between gap-1">
+                                <div class="d-flex align-items-center gap-2 min-w-0">
+                                    <img src="assets/avatar-4.jpg" alt="Sina Ray" class="rounded-circle author-avatar">
+                                    <span class="small text-muted text-truncate">Sina Ray</span>
+                                </div>
+                                <i class="bi bi-bookmark text-muted flex-shrink-0"></i>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col d-none d-lg-block">
+                        <article class="card course-card h-100 border-0 shadow-sm">
+                            <img src="assets/course-laravel.jpg" class="card-img-top course-thumb" alt="Laravel course">
+                            <div class="card-body p-2 p-sm-3 d-flex flex-column">
+                                <h3 class="h6 fw-bold course-title mb-2">
+                                    <a href="#" class="text-decoration-none text-dark">Laravel: The Ultimate Beginner's Guide to Learn</a>
+                                </h3>
+                                <div class="course-meta text-muted mb-2 d-flex align-items-center flex-nowrap gap-2">
+                                    <span class="text-nowrap"><i class="bi bi-clock me-1"></i>1h 00m</span>
+                                    <span class="level-bars level-beginner text-nowrap"><i class="bi bi-bar-chart-fill"></i> Beginner</span>
+                                </div>
+                                <div class="course-rating mb-2 d-flex align-items-center flex-nowrap gap-1">
+                    <span class="text-warning text-nowrap">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </span>
+                                    <span class="fw-semibold text-warning">4.5</span>
+                                    <span class="text-muted text-truncate">(2,500)</span>
+                                </div>
+                                <div class="mt-auto pt-1">
+                                    <span class="fw-bold text-dark">$170</span>
+                                    <span class="text-muted text-decoration-line-through small ms-1">$220</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 pt-0 px-2 px-sm-3 pb-3 d-flex align-items-center justify-content-between gap-1">
+                                <div class="d-flex align-items-center gap-2 min-w-0">
+                                    <img src="assets/avatar-5.jpg" alt="Sobo Rikhan" class="rounded-circle author-avatar">
+                                    <span class="small text-muted text-truncate">Sobo Rikhan</span>
+                                </div>
+                                <i class="bi bi-bookmark text-muted flex-shrink-0"></i>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <button class="carousel-arrow next-arrow" type="button" aria-label="Next courses">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+        <section id="popular" class="mb-5">
+            <h2 class="h4 fw-bold text-dark mb-3">Most Popular</h2>
+            <div class="carousel-wrapper position-relative">
+                <button class="carousel-arrow prev-arrow" type="button" aria-label="Previous courses">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+
+                <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+                    <div class="col">
+                        <article class="card course-card h-100 border-0 shadow-sm">
+                            <img src="assets/course-html.jpg" class="card-img-top course-thumb" alt="HTML5 course">
+                            <div class="card-body p-2 p-sm-3 d-flex flex-column">
+                                <h3 class="h6 fw-bold course-title mb-2">
+                                    <a href="#" class="text-decoration-none text-dark">HTML Full Course - Build a Website Tutorial</a>
+                                </h3>
+                                <div class="course-meta text-muted mb-2 d-flex align-items-center flex-nowrap gap-2">
+                                    <span class="text-nowrap"><i class="bi bi-clock me-1"></i>3h 15m</span>
+                                    <span class="level-bars level-beginner text-nowrap"><i class="bi bi-bar-chart-fill"></i> Beginner</span>
+                                </div>
+                                <div class="course-rating mb-2 d-flex align-items-center flex-nowrap gap-1">
+                    <span class="text-warning text-nowrap">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><i class="bi bi-star"></i>
+                    </span>
+                                    <span class="fw-semibold text-warning">3.0</span>
+                                    <span class="text-muted text-truncate">(1,600)</span>
+                                </div>
+                                <div class="mt-auto pt-1">
+                                    <span class="fw-bold text-dark">$550</span>
+                                    <span class="text-muted text-decoration-line-through small ms-1">$700</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 pt-0 px-2 px-sm-3 pb-3 d-flex align-items-center justify-content-between gap-1">
+                                <div class="d-flex align-items-center gap-2 min-w-0">
+                                    <img src="assets/avatar-6.jpg" alt="Miston Wilson" class="rounded-circle author-avatar">
+                                    <span class="small text-muted text-truncate">Miston Wilson</span>
+                                </div>
+                                <i class="bi bi-bookmark text-muted flex-shrink-0"></i>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card course-card h-100 border-0 shadow-sm">
+                            <img src="assets/course-javascript.jpg" class="card-img-top course-thumb" alt="JavaScript course">
+                            <div class="card-body p-2 p-sm-3 d-flex flex-column">
+                                <h3 class="h6 fw-bold course-title mb-2">
+                                    <a href="#" class="text-decoration-none text-dark">A Complete Beginner's Guide to JavaScript</a>
+                                </h3>
+                                <div class="course-meta text-muted mb-2 d-flex align-items-center flex-nowrap gap-2">
+                                    <span class="text-nowrap"><i class="bi bi-clock me-1"></i>4h 10m</span>
+                                    <span class="level-bars level-advance text-nowrap"><i class="bi bi-bar-chart-fill"></i> Advance</span>
+                                </div>
+                                <div class="course-rating mb-2 d-flex align-items-center flex-nowrap gap-1">
+                    <span class="text-warning text-nowrap">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i><i class="bi bi-star"></i>
+                    </span>
+                                    <span class="fw-semibold text-warning">3.5</span>
+                                    <span class="text-muted text-truncate">(7,500)</span>
+                                </div>
+                                <div class="mt-auto pt-1">
+                                    <span class="fw-bold text-dark">$700</span>
+                                    <span class="text-muted text-decoration-line-through small ms-1">$850</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 pt-0 px-2 px-sm-3 pb-3 d-flex align-items-center justify-content-between gap-1">
+                                <div class="d-flex align-items-center gap-2 min-w-0">
+                                    <img src="assets/avatar-3.jpg" alt="Jenny Wilson" class="rounded-circle author-avatar">
+                                    <span class="small text-muted text-truncate">Jenny Wilson</span>
+                                </div>
+                                <i class="bi bi-bookmark text-muted flex-shrink-0"></i>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col d-none d-lg-block">
+                        <article class="card course-card h-100 border-0 shadow-sm">
+                            <img src="assets/course-node.jpg" class="card-img-top course-thumb" alt="Node.js course">
+                            <div class="card-body p-2 p-sm-3 d-flex flex-column">
+                                <h3 class="h6 fw-bold course-title mb-2">
+                                    <a href="#" class="text-decoration-none text-dark">Beginning Node.js, Express &amp; MongoDB Development</a>
+                                </h3>
+                                <div class="course-meta text-muted mb-2 d-flex align-items-center flex-nowrap gap-2">
+                                    <span class="text-nowrap"><i class="bi bi-clock me-1"></i>2h 00m</span>
+                                    <span class="level-bars level-intermediate text-nowrap"><i class="bi bi-bar-chart-fill"></i> Intermediate</span>
+                                </div>
+                                <div class="course-rating mb-2 d-flex align-items-center flex-nowrap gap-1">
+                    <span class="text-warning text-nowrap">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </span>
+                                    <span class="fw-semibold text-warning">4.5</span>
+                                    <span class="text-muted text-truncate">(15,700)</span>
+                                </div>
+                                <div class="mt-auto pt-1">
+                                    <span class="fw-bold text-dark">$800</span>
+                                    <span class="text-muted text-decoration-line-through small ms-1">$1050</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 pt-0 px-2 px-sm-3 pb-3 d-flex align-items-center justify-content-between gap-1">
+                                <div class="d-flex align-items-center gap-2 min-w-0">
+                                    <img src="assets/avatar-4.jpg" alt="Sina Ray" class="rounded-circle author-avatar">
+                                    <span class="small text-muted text-truncate">Sina Ray</span>
+                                </div>
+                                <i class="bi bi-bookmark text-muted flex-shrink-0"></i>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col d-none d-lg-block">
+                        <article class="card course-card h-100 border-0 shadow-sm">
+                            <img src="assets/course-react.jpg" class="card-img-top course-thumb" alt="React course">
+                            <div class="card-body p-2 p-sm-3 d-flex flex-column">
+                                <h3 class="h6 fw-bold course-title mb-2">
+                                    <a href="#" class="text-decoration-none text-dark">How to easily create a website with React</a>
+                                </h3>
+                                <div class="course-meta text-muted mb-2 d-flex align-items-center flex-nowrap gap-2">
+                                    <span class="text-nowrap"><i class="bi bi-clock me-1"></i>3h 55m</span>
+                                    <span class="level-bars level-advance text-nowrap"><i class="bi bi-bar-chart-fill"></i> Advance</span>
+                                </div>
+                                <div class="course-rating mb-2 d-flex align-items-center flex-nowrap gap-1">
+                    <span class="text-warning text-nowrap">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </span>
+                                    <span class="fw-semibold text-warning">4.5</span>
+                                    <span class="text-muted text-truncate">(1,500)</span>
+                                </div>
+                                <div class="mt-auto pt-1">
+                                    <span class="fw-bold text-dark">$600</span>
+                                    <span class="text-muted text-decoration-line-through small ms-1">$750</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 pt-0 px-2 px-sm-3 pb-3 d-flex align-items-center justify-content-between gap-1">
+                                <div class="d-flex align-items-center gap-2 min-w-0">
+                                    <img src="assets/avatar-7.jpg" alt="April Noms" class="rounded-circle author-avatar">
+                                    <span class="small text-muted text-truncate">April Noms</span>
+                                </div>
+                                <i class="bi bi-bookmark text-muted flex-shrink-0"></i>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <button class="carousel-arrow next-arrow" type="button" aria-label="Next courses">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+        <section id="trending">
+            <h2 class="h4 fw-bold text-dark mb-3">Trending</h2>
+            <div class="carousel-wrapper position-relative">
+                <button class="carousel-arrow prev-arrow" type="button" aria-label="Previous courses">
+                    <i class="bi bi-chevron-left"></i>
+                </button>
+
+                <div class="row row-cols-2 row-cols-lg-4 g-3 g-lg-4">
+                    <div class="col">
+                        <article class="card course-card h-100 border-0 shadow-sm">
+                            <img src="assets/course-gatsby.jpg" class="card-img-top course-thumb" alt="Gatsby course">
+                            <div class="card-body p-2 p-sm-3 d-flex flex-column">
+                                <h3 class="h6 fw-bold course-title mb-2">
+                                    <a href="#" class="text-decoration-none text-dark">Revolutionize how you build the web</a>
+                                </h3>
+                                <div class="course-meta text-muted mb-2 d-flex align-items-center flex-nowrap gap-2">
+                                    <span class="text-nowrap"><i class="bi bi-clock me-1"></i>1h 46m</span>
+                                    <span class="level-bars level-intermediate text-nowrap"><i class="bi bi-bar-chart-fill"></i> Intermediate</span>
+                                </div>
+                                <div class="course-rating mb-2 d-flex align-items-center flex-nowrap gap-1">
+                    <span class="text-warning text-nowrap">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><i class="bi bi-star"></i><i class="bi bi-star"></i>
+                    </span>
+                                    <span class="fw-semibold text-warning">2.0</span>
+                                    <span class="text-muted text-truncate">(16,500)</span>
+                                </div>
+                                <div class="mt-auto pt-1">
+                                    <span class="fw-bold text-dark">$800</span>
+                                    <span class="text-muted text-decoration-line-through small ms-1">$850</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 pt-0 px-2 px-sm-3 pb-3 d-flex align-items-center justify-content-between gap-1">
+                                <div class="d-flex align-items-center gap-2 min-w-0">
+                                    <img src="assets/avatar-3.jpg" alt="Jenny Wilson" class="rounded-circle author-avatar">
+                                    <span class="small text-muted text-truncate">Jenny Wilson</span>
+                                </div>
+                                <i class="bi bi-bookmark text-muted flex-shrink-0"></i>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col">
+                        <article class="card course-card h-100 border-0 shadow-sm">
+                            <img src="assets/course-html.jpg" class="card-img-top course-thumb" alt="HTML5 course">
+                            <div class="card-body p-2 p-sm-3 d-flex flex-column">
+                                <h3 class="h6 fw-bold course-title mb-2">
+                                    <a href="#" class="text-decoration-none text-dark">HTML Full Course - Build a Website Tutorial</a>
+                                </h3>
+                                <div class="course-meta text-muted mb-2 d-flex align-items-center flex-nowrap gap-2">
+                                    <span class="text-nowrap"><i class="bi bi-clock me-1"></i>3h 15m</span>
+                                    <span class="level-bars level-beginner text-nowrap"><i class="bi bi-bar-chart-fill"></i> Beginner</span>
+                                </div>
+                                <div class="course-rating mb-2 d-flex align-items-center flex-nowrap gap-1">
+                    <span class="text-warning text-nowrap">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i><i class="bi bi-star"></i>
+                    </span>
+                                    <span class="fw-semibold text-warning">3.0</span>
+                                    <span class="text-muted text-truncate">(1,600)</span>
+                                </div>
+                                <div class="mt-auto pt-1">
+                                    <span class="fw-bold text-dark">$550</span>
+                                    <span class="text-muted text-decoration-line-through small ms-1">$700</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 pt-0 px-2 px-sm-3 pb-3 d-flex align-items-center justify-content-between gap-1">
+                                <div class="d-flex align-items-center gap-2 min-w-0">
+                                    <img src="assets/avatar-6.jpg" alt="Miston Wilson" class="rounded-circle author-avatar">
+                                    <span class="small text-muted text-truncate">Miston Wilson</span>
+                                </div>
+                                <i class="bi bi-bookmark text-muted flex-shrink-0"></i>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col d-none d-lg-block">
+                        <article class="card course-card h-100 border-0 shadow-sm">
+                            <img src="assets/course-node.jpg" class="card-img-top course-thumb" alt="Node.js course">
+                            <div class="card-body p-2 p-sm-3 d-flex flex-column">
+                                <h3 class="h6 fw-bold course-title mb-2">
+                                    <a href="#" class="text-decoration-none text-dark">Beginning Node.js, Express &amp; MongoDB Development</a>
+                                </h3>
+                                <div class="course-meta text-muted mb-2 d-flex align-items-center flex-nowrap gap-2">
+                                    <span class="text-nowrap"><i class="bi bi-clock me-1"></i>2h 00m</span>
+                                    <span class="level-bars level-intermediate text-nowrap"><i class="bi bi-bar-chart-fill"></i> Intermediate</span>
+                                </div>
+                                <div class="course-rating mb-2 d-flex align-items-center flex-nowrap gap-1">
+                    <span class="text-warning text-nowrap">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </span>
+                                    <span class="fw-semibold text-warning">4.5</span>
+                                    <span class="text-muted text-truncate">(15,700)</span>
+                                </div>
+                                <div class="mt-auto pt-1">
+                                    <span class="fw-bold text-dark">$800</span>
+                                    <span class="text-muted text-decoration-line-through small ms-1">$1050</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 pt-0 px-2 px-sm-3 pb-3 d-flex align-items-center justify-content-between gap-1">
+                                <div class="d-flex align-items-center gap-2 min-w-0">
+                                    <img src="assets/avatar-4.jpg" alt="Sina Ray" class="rounded-circle author-avatar">
+                                    <span class="small text-muted text-truncate">Sina Ray</span>
+                                </div>
+                                <i class="bi bi-bookmark text-muted flex-shrink-0"></i>
+                            </div>
+                        </article>
+                    </div>
+
+                    <div class="col d-none d-lg-block">
+                        <article class="card course-card h-100 border-0 shadow-sm">
+                            <img src="assets/course-laravel.jpg" class="card-img-top course-thumb" alt="Laravel course">
+                            <div class="card-body p-2 p-sm-3 d-flex flex-column">
+                                <h3 class="h6 fw-bold course-title mb-2">
+                                    <a href="#" class="text-decoration-none text-dark">Laravel: The Ultimate Beginner's Guide to Learn</a>
+                                </h3>
+                                <div class="course-meta text-muted mb-2 d-flex align-items-center flex-nowrap gap-2">
+                                    <span class="text-nowrap"><i class="bi bi-clock me-1"></i>1h 00m</span>
+                                    <span class="level-bars level-beginner text-nowrap"><i class="bi bi-bar-chart-fill"></i> Beginner</span>
+                                </div>
+                                <div class="course-rating mb-2 d-flex align-items-center flex-nowrap gap-1">
+                    <span class="text-warning text-nowrap">
+                      <i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i>
+                    </span>
+                                    <span class="fw-semibold text-warning">4.5</span>
+                                    <span class="text-muted text-truncate">(2,500)</span>
+                                </div>
+                                <div class="mt-auto pt-1">
+                                    <span class="fw-bold text-dark">$170</span>
+                                    <span class="text-muted text-decoration-line-through small ms-1">$220</span>
+                                </div>
+                            </div>
+                            <div class="card-footer bg-white border-top-0 pt-0 px-2 px-sm-3 pb-3 d-flex align-items-center justify-content-between gap-1">
+                                <div class="d-flex align-items-center gap-2 min-w-0">
+                                    <img src="assets/avatar-5.jpg" alt="Sobo Rikhan" class="rounded-circle author-avatar">
+                                    <span class="small text-muted text-truncate">Sobo Rikhan</span>
+                                </div>
+                                <i class="bi bi-bookmark text-muted flex-shrink-0"></i>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+
+                <button class="carousel-arrow next-arrow" type="button" aria-label="Next courses">
+                    <i class="bi bi-chevron-right"></i>
+                </button>
+            </div>
+        </section>
+    </div>
+</main>
+
+<footer class="pt-2 pb-4">
+    <div class="container border-top pt-3">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-center gap-2 small text-muted">
+            <div>© 2022 Geeks. All Rights Reserved.</div>
+            <ul class="list-inline mb-0">
+                <li class="list-inline-item"><a href="#" class="text-muted text-decoration-none">Privacy</a></li>
+                <li class="list-inline-item ms-3"><a href="#" class="text-muted text-decoration-none">Terms</a></li>
+                <li class="list-inline-item ms-3"><a href="#" class="text-muted text-decoration-none">Feedback</a></li>
+                <li class="list-inline-item ms-3"><a href="#" class="text-muted text-decoration-none">Support</a></li>
+            </ul>
+        </div>
+    </div>
+</footer>
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
